@@ -1,8 +1,8 @@
 class Snapdot < Formula
   desc "Hands-off restic backups for macOS with an LED status in the menu bar"
   homepage "https://melihsd.github.io/snapdot/"
-  url "https://github.com/melihsd/snapdot/archive/refs/tags/v0.8.3.tar.gz"
-  sha256 "90f959787053b81f2015d19721ccbf04846830874620c6f9426c5058f4bf308f"
+  url "https://github.com/melihsd/snapdot/archive/refs/tags/v0.9.0.tar.gz"
+  sha256 "d848399ef599840e1a7912f0327e891c6cf7163566395bddce67de753ba577a3"
   license "MIT"
 
   depends_on macos: :sonoma
